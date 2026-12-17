@@ -1,0 +1,7 @@
+# TYPE//RACE has no external dependencies.
+#
+# It uses only the Python standard library. Tkinter (the GUI toolkit) is part of
+# the Python installation itself, so it is NOT installed with pip.
+#
+# If `import tkinter` fails on Linux, install it with your system package manager:
+#   Debian/Ubuntu:  sudo apt install python3-tk
